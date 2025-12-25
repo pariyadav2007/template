@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>
+            trial template1
+        </title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+        <style>
+            body{
+                margin:0px;
+                padding:0px;
+                font-family: 'Times New Roman', Times, serif;
+            }
+            header
+            {
+                position: fixed;
+                top:0px;
+                width: 100%;
+                z-index: 1;
+            }
+            .menubar
+            {
+                background-color: #000; /*#CC9933*/
+                height: 70px;
+                display: flex;             /*5A070B*/
+            }
+            .menubar img
+            {
+                padding-left: 30px;
+                height: 100px;
+            }
+            
+            .menubar a
+            {
+                text-decoration: none;
+                display: inline-block;
+                padding-top: 20px;
+                padding-left:10px;
+                padding-right:20px;
+                font-size: 25px;
+                
+                color:#ffffff;
+            }
+            .menubar input
+            {
+                height:30px;
+                width:300px;
+                border-radius: 100px;
+                margin-top: 17px;
+                margin-left: 40px;
+                margin-right: 20px;
+            }
+            .menubar a:hover
+            {
+                color: white;
+                background-image:url(../images/diamond9.webp);
+                border-radius: 100%;
+            }
+            .designHome
+            {
+                background-image: url("https://th.bing.com/th/id/OIP.NFyphI7Utc4qB3myOO_RzgHaEJ?w=333&h=187&c=7&r=0&o=5&pid=1.7");  
+                background-repeat: no-repeat;
+                background-position: center;
+                background-size: cover;
+                height:500px;
+                width:100%;
+                margin-top: 70px;
+                text-align: center;
+                color: white;
+                opacity: 0.7;
+            }
+            
+            
+            .designHome:hover
+            {
+                opacity: 1;
+                
+            }
+            .hera
+            {
+            width:0px;
+		    overflow:hidden;	
+		    white-space:nowrap;
+		    animation:text 5s steps(15)infinite; 
+		    font-size: 100px;
+		    text-shadow: 2px 3px 4px white;
+            margin:0px;
+            }
+            @keyframes text
+            {
+		        0%{
+			        width: 0ch;
+		        }
+		        50%{
+			        width: 29ch;
+		        }
+	        }   
+        .designHome p
+        {
+            font-size:40px;
+            color: #fff;
+            text-shadow: 2px 3px 4px #d3b67c;
+            font-weight: bolder;
+            margin: 0px;
+            font-family: 'Times New Roman', Times, serif;
+            /* margin:30px; */
+        }
+        .about
+        {
+            background-color: black;
+            height: 600px;
+            width:100%;
+            margin-top: -69px;
+        }
+        .aboutHera{
+            display: flex;
+            padding:20px;
+            background-color: #fff;
+            height: 400px;
+            width:100%;
+            align-items: center;
+            margin-top: -60px;
+        }
+        
+        .aboutHera div
+        {
+            height:400px;
+            width:100%;
+            background-image:url(../images/diamond5.webp);
+            background-repeat: no-repeat;
+            background-size: cover;
+            color: #fff;
+            padding: 10px;
+            margin-top: 0px;;
+            
+        }
+        
+        .pendant
+        {
+            height: 1180px;
+            width: 100%;
+            background-color: #000000;
+            padding-top:20px;
+            padding-bottom: 40px;
+            padding-left: 20px;
+            padding-right: 20px;
+            margin:0px;
+        }
+        /* .pendant1 img
+        {
+            height: 220px;
+            width:263px;
+            margin:0px;
+            padding-top:0px;
+            opacity: 0.3;
+        }  */
+        .pendant1 img
+        {
+            height: 200px;
+            width:263px;
+            margin:0px;
+            padding-top:0px;
+            opacity: 0.3;
+        }  
+        .pendant img:hover
+        {
+            /* transform: scale(2,2);
+            transition: ease-in-out 0.8s;
+            opacity:1;
+            z-index: 2;
+            border: 10px solid white;
+            border-radius: 50%; */
+            transform: scale(1.2, 1.2);
+            transition: ease-in-out 0.8s;
+            opacity: 1;
+            z-index: 2;
+            border: 2px solid white;
+            border-radius: 10%;
+        }
+        .Pbutton
+        {
+            height: 70px;
+            width: 140px;
+            border-radius: 10%;
+            align-self: center;
+            margin-left: 580px;
+            margin-top: 40px;
+            font-size: 20px;
+        }
+        .ring
+        {
+            height: 920px;
+            width: 100%;
+            background-color: #f1efef;
+            padding-top:20px;
+            padding-bottom: 40px;
+            padding-left: 20px;
+            padding-right: 20px;
+            margin-top:100px;
+        }
+        .service b
+        {
+            font-size: 20px;
+            font-family :Verdana, Geneva, Tahoma, sans-serif;
+        }
+        
+        .contact
+        {
+            height: 550px;
+            width:100%;
+            background-color: black;
+            color: white;
+            padding:20px;
+            display: flex;
+        }
+        .contact div
+        {
+            width:40%;
+        }
+        .contact div form
+        {
+            background-color: #fff;
+            padding:20px;
+            height:400px;
+            color:black;
+            font-size: 30px;
+            border-radius: 20px;
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+
+        }
+        .contact div form input
+        {
+            height:32px;
+            width:450px;
+            border-radius: 20px;
+        }
+
+
+
+
+
+
+
+
+
+
+        .tryBack
+        {
+            height:850px;
+            width:100%;
+            background-image: url(../images/tryback.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            border: 2px groove white;
+        }
+        .tryOp
+        {
+            background-color: rgba(255,255,255,0.4);
+            height:750px;
+            width:80%;
+            justify-self: center;
+            margin:40px;
+            align-content: center;
+            padding:20px;
+            text-align: center;
+            border-radius: 50px;
+        }
+        .tryOp p b
+        {
+            font-size: 20px;
+            font-family :Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+        
+            /* 
+            https://th.bing.com/th/id/OIP.8ApLAwBLLoznrmzwaGfiMgHaE1?w=277&h=180&c=7&r=0&o=7&pid=1.7&rm=3
+
+            https://th.bing.com/th/id/OIP.nxAAtuerG5jVj2UV2E3mpAHaE3?w=245&h=180&c=7&r=0&o=7&pid=1.7&rm=3
+
+            https://th.bing.com/th/id/OIP.nEkbpk-FHBCdyRfZh07AfgAAAA?w=275&h=197&c=7&r=0&o=5&pid=1.7
+
+            https://th.bing.com/th/id/OIP.DyCB40_17ZzeqtPYqBPw4QHaEJ?w=280&h=180&c=7&r=0&o=5&pid=1.7
+            
+            
+            https://th.bing.com/th/id/OIP.CDDujDFj8Qzeh0mGO5KMTQHaEJ?w=308&h=180&c=7&r=0&o=7&pid=1.7&rm=3
+            */
+        </style>
+    </head>
+
+    <body>
+        <header>
+            <div class="menubar">
+                
+                <img src="../images/jewel1.jpg" style="height:70px"/>
+                <!--<span>Mid Diamond Pendant
+                </span>-->
+                <img src="../images/logoname1.jpg" style="height:70px;"/>
+                <input type="text" placeholder="Search Here"  value="" style="text-align: center;"/>
+                <a href="#Home" >Home</a>
+                <a href="#About" >About</a>
+                <a href="#Pendants">Pendants</a>
+                <a href="#Rings">Rings</a>
+                <a href="#Services">Services</a>
+                <a href="#Contact Us">Contact Us</a>
+            </div>
+        </header>
+
+
+        <!--Template of hera jewel-->
+
+
+        <section class="designHome" id="Home">
+            <h2 class="hera">
+                HERA JEWEL
+            </h2>
+            <div>
+                <p style="font-size: 40px;">The HUB Of </p>
+                <p style="font-size: 60px;">DESIGNER DIAMOND JEWELLERY</p>
+                <p style="font-size: 35px;">Experience Luxury</p>
+            </div>
+        </section>
+
+        <!--About Hera Jewel-->
+        <section class="about" id="About">
+            <p align="center" style="font-size: 80px;
+            color: #ffffff;margin-bottom: 0px;font-size: 40px;margin-top: 68px;text-shadow: 3px 2px 3px white,0 0 25px white,0 0 20px white;">About</p>
+            <h2  align="center" style="font-size: 80px;
+            color: #ffffff;margin-top: 10px;text-shadow: 3px 2px 3px white,0 0 25px white,0 0 200px white;">
+                HERA JEWEL
+            </h2>
+            <div class="aboutHera">
+                <div>
+                    <h2 align="center">
+                        About Hera jewel
+                    </h2>
+                    <ul style="list-style-image: url(../images/diamond3.jpg);" align="center">
+                        <li>
+                            <b>Exquisite Craftsmanship:</b> Each Hera Jewel piece is meticulously handcrafted by master artisans, transforming the world's finest diamonds into wearable art of enduring elegance.
+                        </li>
+                        <li>
+                            <b>Curated Diamond Selection:</b> We pride ourselves on sourcing only the most exceptional, ethically-sourced diamonds, chosen for their superior brilliance, cut, and fire.
+                        </li>
+                        <li>
+                            <b>Timeless Luxury Designs:</b> Our collections feature iconic, sophisticated designs that transcend fleeting trends, ensuring your Hera Jewel is a cherished heirloom for generations.
+                        </li>
+                        <li>
+                            <b>Bespoke Client Experience:</b> We offer a highly personalized, one-on-one consultation service, ensuring the creation or selection of a piece that perfectly symbolizes your unique story and vision.
+                        </li>
+                        <li>
+                            <b>A Symbol of Legacy: </b>More than jewelry, a Hera piece is an investment in a moment, an emotion, and a legacy, designed to celebrate life's most significant milestones.
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 align="center">
+                        Special About Hera Jewel
+                    </h2>
+                    <p style="font-size: 18px;" align="justify">
+The city was a blur of motion outside the window, but here, in the soft, private light of the consultation room, time seemed to pause. You ran a finger over the velvet lining of the box, the air thick with anticipation. It wasn't just a purchase you were making; it was the physical embodiment of a lifelong promise, a moment that would define your future. You were here to find the light that would forever outshine all others—the perfect, singular diamond. As the consultant gently placed the Hera Solitaire on the display pad, the stone caught the light, refracting a small, dazzling rainbow that seemed to illuminate the entire room. You felt a quiet certainty settle over you. This was it. Not just a ring, but the start of your most magnificent chapter, sealed by a jewel worthy of the legend you were about to create.
+                    </p>
+                </div>
+                <div>
+                    <h2 align="center">
+                        Satisfaction
+                    </h2>
+                    <p style="font-size: 22px;" align="justify">
+                        The memory of the day was already a precious thing, tucked away in the deepest corner of your heart. It was the moment you decided that 'forever' deserved to be tangible. You recalled the gentle weight of the pendant in your palm—a magnificent pear-cut diamond, suspended on a whisper of platinum. It was less an accessory and more a captured star, its light a quiet testament to strength, elegance, and unyielding self-worth. To choose a Hera Jewel was to declare, without speaking a word, that your life was a masterpiece, and this was its signature.
+                    </p>
+                </div>
+            </div>
+            
+        </section>
+
+
+        <!--Pendant Section start-->
+
+        <section class="pendant" id="Pendants" style="color: white;">
+            <h1 style="background-color: #fff;color: black;" align="center">PENDANTS</h1>
+            <div class="pendant1">
+
+                <img src="https://tse1.mm.bing.net/th/id/OIP.-TzTnRUNyTEodUvBBJWHgAHaJ4?pid=ImgDet&w=206&h=274&c=7&o=7&rm=3" alt="pendant"/>
+                
+
+                <img src="https://tse2.mm.bing.net/th/id/OIP.NUT13Q1JemDO0Y02hr7C3AAAAA?w=400&h=267&rs=1&pid=ImgDetMain&o=7&rm=3" alt="pendant"/>
+
+                <img src="https://tse1.mm.bing.net/th/id/OIP.-TzTnRUNyTEodUvBBJWHgAHaJ4?pid=ImgDet&w=206&h=274&c=7&o=7&rm=3" alt="pendant"/>
+
+                <img src="https://tse1.mm.bing.net/th/id/OIP.1H_GM6hQ-IK_zzEAAs6jnQHaHa?w=1000&h=1000&rs=1&pid=ImgDetMain&o=7&rm=3" alt="pendant"/>
+
+                <img src="https://tse2.mm.bing.net/th/id/OIP.v4P5mWUHb2GeGkUovFXVxwHaEp?rs=1&pid=ImgDetMain&o=7&rm=3" alt="pendant"/>
+
+                <span style="margin-left: 20px;">Rounded Diamond Pendant</span>
+                <span style="margin-left: 150px;">Heart Shape Pendant </span>
+                <span style="margin-left: 110px;">Oval Shape Pendant </span>
+                <span style="margin-left: 130px;">Hexa Shape Pendant </span>
+                <span style="margin-left: 110px;">Teardrop Shape Pendant </span>
+
+                <br/>
+
+                <span style="margin-left: 0px;">With Thin Diamond Coated Chain</span>
+                <span style="margin-left: 40px;">With Rounded Heavy Design Diamond Chain</span>
+                <span style="margin-left: 15px;">With Circle Design Chain</span>
+                <span style="margin-left: 95px;">With Circle Design Chain</span>
+                <span style="margin-left: 90px;">With Light Diamond Chain</span>
+
+                <br/>
+
+                <span style="margin-left: 70px;">MRP $2890</span>
+                <span style="margin-left: 230px;">MRP $5275</span>
+                <span style="margin-left: 160px;">MRP $3681</span>
+                <span style="margin-left: 190px;">MRP $3289</span>
+                <span style="margin-left: 180px;">MRP $1736</span>
+
+                <img src="https://tse4.mm.bing.net/th/id/OIP.byjaPDx3Bet0uIe3hvUFgQAAAA?w=474&h=475&rs=1&pid=ImgDetMain&o=7&rm=3" alt="pendant"/>
+
+                <img src="https://i.pinimg.com/originals/17/5d/b0/175db0c4bdcdfcdb2c4da60335102ebd.jpg" alt="pendant"/>
+
+                <img src="https://tse3.mm.bing.net/th/id/OIP.X0nz3UgxZERGUb7eJJUYAgHaHW?pid=ImgDet&w=206&h=204&c=7&o=7&rm=3" alt="pendant"/>
+
+                <img src="https://tse2.mm.bing.net/th/id/OIP.Acyjdi2VGHL0Xo4TPN3GkAHaHd?pid=ImgDet&w=191&h=192&c=7&o=7&rm=3" alt="pendant"/>
+
+                <img src="https://tse1.mm.bing.net/th/id/OIP.jyBDLbwAia7FeM-V3stUUAHaHa?w=1000&h=1000&rs=1&pid=ImgDetMain&o=7&rm=3" alt="pendant"/>
+
+                <span style="margin-left: 20px;">Rounded Diamond Pendant</span>
+                <span style="margin-left: 150px;">Heart Shape Pendant </span>
+                <span style="margin-left: 110px;">Oval Shape Pendant </span>
+                <span style="margin-left: 130px;">Hexa Shape Pendant </span>
+                <span style="margin-left: 110px;">Teardrop Shape Pendant </span>
+
+                <br/>
+
+                <span style="margin-left: 0px;">With Thin Diamond Coated Chain</span>
+                <span style="margin-left: 40px;">With Rounded Heavy Design Diamond Chain</span>
+                <span style="margin-left: 15px;">With Circle Design Chain</span>
+                <span style="margin-left: 95px;">With Circle Design Chain</span>
+                <span style="margin-left: 90px;">With Light Diamond Chain</span>
+
+                <br/>
+
+                <span style="margin-left: 70px;">MRP $2890</span>
+                <span style="margin-left: 230px;">MRP $5275</span>
+                <span style="margin-left: 160px;">MRP $3681</span>
+                <span style="margin-left: 190px;">MRP $3289</span>
+                <span style="margin-left: 180px;">MRP $1736</span>
+
+                <img src="https://tse2.mm.bing.net/th/id/OIP.v4P5mWUHb2GeGkUovFXVxwHaEp?rs=1&pid=ImgDetMain&o=7&rm=3" alt="pendant"/>
+
+                <img src="https://tse1.mm.bing.net/th/id/OIP.kKleWRDzD3Mudc-DGRucUgHaHa?pid=ImgDet&w=191&h=191&c=7&o=7&rm=3" alt="pendant"/>
+
+                <img src="https://tse1.mm.bing.net/th/id/OIP.1H_GM6hQ-IK_zzEAAs6jnQHaHa?w=1000&h=1000&rs=1&pid=ImgDetMain&o=7&rm=3" alt="pendant"/>
+
+                <img src="https://tse2.mm.bing.net/th/id/OIP.5yhJSbrLSw-2mjsz163xyQHaE7?pid=ImgDet&w=191&h=127&c=7&o=7&rm=3" alt="pendant"/>
+
+                <img src="https://i.etsystatic.com/35177819/c/2000/2000/0/9/il/5a1346/4704825201/il_600x600.4704825201_cnyt.jpg" alt="pendant"/>
+
+                <span style="margin-left: 20px;">Rounded Diamond Pendant</span>
+                <span style="margin-left: 150px;">Heart Shape Pendant </span>
+                <span style="margin-left: 110px;">Oval Shape Pendant </span>
+                <span style="margin-left: 130px;">Hexa Shape Pendant </span>
+                <span style="margin-left: 110px;">Teardrop Shape Pendant </span>
+
+                <br/>
+
+                <span style="margin-left: 0px;">With Thin Diamond Coated Chain</span>
+                <span style="margin-left: 40px;">With Rounded Heavy Design Diamond Chain</span>
+                <span style="margin-left: 15px;">With Circle Design Chain</span>
+                <span style="margin-left: 95px;">With Circle Design Chain</span>
+                <span style="margin-left: 90px;">With Light Diamond Chain</span>
+
+                <br/>
+
+                <span style="margin-left: 70px;">MRP $2890</span>
+                <span style="margin-left: 230px;">MRP $5275</span>
+                <span style="margin-left: 160px;">MRP $3681</span>
+                <span style="margin-left: 190px;">MRP $3289</span>
+                <span style="margin-left: 180px;">MRP $1736</span>
+
+                <img src="https://d17anp2eo56k6j.cloudfront.net/media/catalog/product/a/r/art-deco-diamond-platinum-pendant_1_90-1-1254.jpg" alt="pendant"/>
+
+                <img src="https://tse3.mm.bing.net/th/id/OIP.RNB74w1Yqf6zo1an7veaAAHaE7?w=500&h=333&rs=1&pid=ImgDetMain&o=7&rm=3" alt="pendant"/>
+
+                <img src="https://tse3.mm.bing.net/th/id/OIP.fkH_UWfKtY2MarJewLE5cwHaHa?pid=ImgDet&w=191&h=191&c=7&o=7&rm=3" alt="pendant"/>
+
+                <img src="https://tse1.mm.bing.net/th/id/OIP.99sUlzU-lFt1eXcMuuKjIgHaHZ?pid=ImgDet&w=191&h=191&c=7&o=7&rm=3" alt="pendant"/>
+                <img src="https://tse3.mm.bing.net/th/id/OIP.fkH_UWfKtY2MarJewLE5cwHaHa?pid=ImgDet&w=191&h=191&c=7&o=7&rm=3" alt="pendant"/>
+
+
+                <span style="margin-left: 20px;">Rounded Diamond Pendant</span>
+                <span style="margin-left: 150px;">Heart Shape Pendant </span>
+                <span style="margin-left: 110px;">Oval Shape Pendant </span>
+                <span style="margin-left: 130px;">Hexa Shape Pendant </span>
+                <span style="margin-left: 110px;">Teardrop Shape Pendant </span>
+
+                <br/>
+
+                <span style="margin-left: 0px;">With Thin Diamond Coated Chain</span>
+                <span style="margin-left: 40px;">With Rounded Heavy Design Diamond Chain</span>
+                <span style="margin-left: 15px;">With Circle Design Chain</span>
+                <span style="margin-left: 95px;">With Circle Design Chain</span>
+                <span style="margin-left: 90px;">With Light Diamond Chain</span>
+
+                <br/>
+
+                <span style="margin-left: 70px;">MRP $2890</span>
+                <span style="margin-left: 230px;">MRP $5275</span>
+                <span style="margin-left: 160px;">MRP $3681</span>
+                <span style="margin-left: 190px;">MRP $3289</span>
+                <span style="margin-left: 180px;">MRP $1736</span>
+                <br/>
+                <button class="Pbutton">View All</button>
+                
+            </div>
+        </section>
+
+
+
+        <!--Rings Section start-->
+
+
+
+
+        <section class="pendant" id="Rings" style="color: white;">
+            <h1 style="background-color: #fff;color: black;" align="center">RINGS</h1>
+            <div class="pendant1">
+
+                <img src="https://th.bing.com/th/id/OIP.TcPiqecTBq0fnmenRmoONAHaE7?w=273&h=181&c=7&r=0&o=7&pid=1.7&rm=3" alt="pendant"/>
+                
+
+                <img src="https://th.bing.com/th/id/OIP.fnFIemlo5rGZYTEbHvbLvAHaHa?w=200&h=201&c=7&r=0&o=7&pid=1.7&rm=3" alt="pendant"/>
+
+                <img src="https://th.bing.com/th/id/OIP.nxAAtuerG5jVj2UV2E3mpAHaE3?w=269&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="pendant"/>
+
+                <img src="https://th.bing.com/th/id/OIP.uSy96KdBZgfI1ht6se7vkQHaFF?w=282&h=194&c=7&r=0&o=7&pid=1.7&rm=3" alt="pendant"/>
+
+                
+
+                <img src="https://th.bing.com/th/id/OIP.dwkj3TDxWPRluddp3f2aZgHaEJ?w=298&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="pendant"/>
+
+
+                <span style="margin-left: 80px;">Mid Diamond</span>
+                <span style="margin-left: 170px;">Rounded Diamond</span>
+                <span style="margin-left: 130px;">Small Leaf Design</span>
+                <span style="margin-left: 130px;">Flower Shape</span>
+                <span style="margin-left: 220px;">Five Diamond</span>
+
+                <br/>
+
+                <span style="margin-left: 72px;">With  Leaf  Style</span>
+                <span style="margin-left: 155px;">With  Beautiful  Chains</span>
+                <span style="margin-left: 120px;">With  Whole  Front</span>
+                <span style="margin-left: 130px;">With  Side  Leaf</span>
+                <span style="margin-left: 190px;">With  Metallic  Look</span>
+                
+
+                
+
+                <br/>
+
+                <span style="margin-left: 80px;">MRP $2890</span>
+                <span style="margin-left: 200px;">MRP $5275</span>
+                <span style="margin-left: 180px;">MRP $3681</span>
+                <span style="margin-left: 155px;">MRP $3289</span>
+                <span style="margin-left: 240px;">MRP $1736</span>
+
+                <img src="https://th.bing.com/th/id/OIP.zWey1R2DY8vDKcHV0Kh6RgHaHa?w=197&h=197&c=7&r=0&o=7&pid=1.7&rm=3" alt="pendant"/>
+
+                <img src="https://th.bing.com/th/id/OIP.mbOoOa13EfrrMlDPsfgj0gHaE8?w=295&h=197&c=7&r=0&o=7&pid=1.7&rm=3" alt="pendant"/>
+
+                <img src="https://th.bing.com/th/id/OIP.zWey1R2DY8vDKcHV0Kh6RgHaHa?w=197&h=197&c=7&r=0&o=7&pid=1.7&rm=3" alt="pendant"/>
+
+                <img src="https://th.bing.com/th/id/OIP.Kt5w_hghuAhXwL_QnrgiXwHaLH?w=115&h=180&c=7&r=0&o=5&pid=1.7" alt="pendant"/>
+
+                <img src="https://th.bing.com/th/id/OIP.eGNJcKbckQo0qP2W_2j0ogHaFj?w=205&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="pendant"/>
+
+                <span style="margin-left: 70px;">Couple Rings</span>
+                <span style="margin-left: 200px;">Couple Rings</span>
+                <span style="margin-left: 160px;">Couple Rings</span>
+                <span style="margin-left: 180px;">Couple Rings</span>
+                <span style="margin-left: 180px;">Couple Rings</span>
+
+                <br/>
+
+                <span style="margin-left: 0px;">With Mid Diamond And Small Ones</span>
+                <span style="margin-left: 80px;">With Both Premium Look</span>
+                <span style="margin-left: 90px;">With Small Diamond</span>
+                <span style="margin-left: 129px;">With Coated Diamond</span>
+                <span style="margin-left: 130px;">With Plain And Coats</span>
+
+                <br/>
+
+                <span style="margin-left: 70px;">MRP $2890</span>
+                <span style="margin-left: 230px;">MRP $5275</span>
+                <span style="margin-left: 160px;">MRP $3681</span>
+                <span style="margin-left: 190px;">MRP $3289</span>
+                <span style="margin-left: 180px;">MRP $1736</span>
+
+                <img src="https://th.bing.com/th/id/OIP.nNAdaSG36NrgkXnLSHDuNgHaEJ?w=294&h=180&c=7&r=0&o=5&pid=1.7" alt="pendant"/>
+
+                <img src="https://th.bing.com/th/id/OIP.JdbNYVcFAhPsQFz64NiF0AHaE7?w=230&h=180&c=7&r=0&o=5&pid=1.7" alt="pendant"/>
+
+                <img src="https://th.bing.com/th/id/OIP.QjyzTPaxd2u-Kmq_GILECgAAAA?w=209&h=180&c=7&r=0&o=5&pid=1.7" alt="pendant"/>
+
+                <img src="https://th.bing.com/th/id/OIP.nNAdaSG36NrgkXnLSHDuNgHaEJ?w=294&h=180&c=7&r=0&o=5&pid=1.7" alt="pendant"/>
+
+                <img src="https://th.bing.com/th/id/OIP.OrsCm0sMNl9eW4AAfj2D3wHaE8?w=247&h=180&c=7&r=0&o=5&pid=1.7" alt="pendant"/>
+
+                <span style="margin-left: 80px;">Couple Rings</span>
+                <span style="margin-left: 190px;">Mid Diamond</span>
+                <span style="margin-left: 170px;">Mid Diamond</span>
+                <span style="margin-left: 190px;">Leaf Look</span>
+                <span style="margin-left: 150px;">Royal Edges Look</span>
+
+                <br/>
+
+                <span style="margin-left: 0px;">With Square Shape Diamond Cutting</span>
+                <span style="margin-left: 107px;">With Royal Look</span>
+                <span style="margin-left: 120px;">With Mid Diamond One</span>
+                <span style="margin-left: 100px;">With Circle Design Chain</span>
+                <span style="margin-left: 95px;">With Centered Diamond</span>
+
+                <br/>
+
+                <span style="margin-left: 70px;">MRP $2890</span>
+                <span style="margin-left: 230px;">MRP $5275</span>
+                <span style="margin-left: 160px;">MRP $3681</span>
+                <span style="margin-left: 190px;">MRP $3289</span>
+                <span style="margin-left: 180px;">MRP $1736</span>
+
+                <img src="https://th.bing.com/th/id/OIP.hQdXmoJfRwkCCMpO_mqKWgHaFF?w=282&h=194&c=7&r=0&o=7&pid=1.7&rm=3https://th.bing.com/th/id/OIP.cRtrSbpluK4e2TOmqvZ3lwHaHa?w=200&h=200&c=7&r=0&o=7&pid=1.7&rm=3" alt="pendant"/>
+
+                <img src="https://th.bing.com/th/id/OIP.eGNJcKbckQo0qP2W_2j0ogHaFj?w=267&h=200&c=7&r=0&o=7&pid=1.7&rm=3" alt="pendant"/>
+
+                <img src="https://th.bing.com/th/id/OIP.vaIF4NLkvNuFabyAq7m3hAHaE8?w=267&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="pendant"/>
+
+                <img src="https://th.bing.com/th/id/OIP.yvGRiDg_Q_zp352V1OLr0wHaEJ?w=298&h=180&c=7&r=0&o=7&pid=1.7&rm=3"/>
+
+                <img src="https://th.bing.com/th/id/OIP.Hvg4-zD_iFeDYrQiPWgDHQHaEJ?w=273&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="pentant"/>
+                
+
+                <span style="margin-left: 30px;">Royal Edges Look</span>
+                <span style="margin-left: 200px;">Couple Rings</span>
+                <span style="margin-left: 190px;">Oval Shape</span>
+                <span style="margin-left: 150px;">Centered Diamond</span>
+                <span style="margin-left: 160px;">Royal Diamond</span>
+
+                <br/>
+
+                <span style="margin-left: 0px;">With Thin Diamond Coated</span>
+                <span style="margin-left: 80px;">With Rounded Heavy Design Diamond</span>
+                <span style="margin-left: 90px;">With Leaf Design</span>
+                <span style="margin-left: 125px;">With Small Diamond</span>
+                <span style="margin-left: 137px;">With Plain Diamond</span>
+
+                <br/>
+
+                <span style="margin-left: 70px;">MRP $2890</span>
+                <span style="margin-left: 230px;">MRP $5275</span>
+                <span style="margin-left: 160px;">MRP $3681</span>
+                <span style="margin-left: 190px;">MRP $3289</span>
+                <span style="margin-left: 180px;">MRP $1736</span>
+                <br/>
+                <button class="Pbutton">View All</button>
+            </div>
+        </section>
+
+
+        <!--Section Start of Services-->
+
+        <section class="service" id="Services">
+            <h1 align="center" style="background-color: #fff;color: #000;">Services</h1>
+            <div class="tryBack">
+            <div class="tryOp" align="center">
+                <p>
+                    <b><u>Explore 9K Gold Jewellery
+9K gold jewellery</u></b> <br/> also known as 9kt, 9 carat, or 9ct gold — offers a balance between purity, durability, and price. It’s ideal for those looking to invest in affordable gold jewellery without compromising on look or quality. Whether you're buying your first gold accessory or expanding your collection, 9kt gold provides strength, shine, and style at a reasonable cost.<br/><br/>
+
+This alloy is known for its lightweight nature, making it a favorite for daily wear. It's especially suitable for those seeking lightweight jewellery that looks refined and feels comfortable.<br/><br/>
+
+<b><u>Why Choose CaratLane for 9K Gold?</u></b><br/>
+Looking for fine jewellery that’s both affordable and versatile? Our 9K gold jewellery blends modern design with everyday practicality. Whether you're shopping for workwear, gifting, or a meaningful personal purchase, our range of 9K gold jewellery offers certified quality and lasting value.
+<br/><br/>
+<b><u>Certified 9K Gold Rings, Earrings & Pendants
+9K Gold Rings</u></b><br/>
+Explore a range of 9K gold rings designed for all occasions. From bold bands to slim, stackable designs, our collection includes men’s 9K gold rings as well as solitaire-inspired options.<br/><br/>
+
+<b><u>9K Gold Earrings</u></b><br/>
+CaratLane’s 9K gold earrings include studs, hoops, and drop earrings perfect for day-to-night transitions. For a mix of minimalism and tradition, browse our women’s 9K gold earrings that suit every outfit.<br/><br/>
+
+<b><u>9K Gold Pendants</u></b><br/>
+Looking for versatile pendants? Choose from designs like the 9K gold circle necklace, 9K gold butterfly pendant, or personalised motifs. Our 9K gold pendants pair beautifully with simple chains for a polished look.<br/><br/>
+
+<b><u>Jewellery That Suits Your Lifestyle & Budget</u></b><br/>
+With most designs under ₹5,000, CaratLane’s jewellery under 5000 range makes it easy to own certified gold. Discover lightweight gold jewellery that fits your budget, and explore our range designed for today’s tastes.<br/><br/>
+
+<b><u>Transparent Pricing with 9K Gold Rates</u></b><br/>
+We display the latest 9K gold price, 9 carat gold price per gram, and purity details so you can shop with clarity. Whether you’re checking the 9K gold value, wondering how much 9 carat gold is per gram, or searching for the 9 gram gold price, you’ll find transparent rates with every listing.<br/><br/>
+
+And yes, 9K gold is real gold — a smart choice for buyers who value both design and durability.<br/><br/>
+
+<b><u>Visit a CaratLane Store or Shop Online</u></b><br/>
+Prefer to browse in person? Locate a CaratLane store near you or drop by one of our jewellery outlets. You can also shop anytime on our online platform, with filters for earrings price, bangle sets, and more — all with free delivery and easy returns.
+                </p>
+            </div>
+        </div>
+
+
+
+
+
+        </section>
+
+        <!--Section Contact Us-->
+
+        <p style="font-size: 40px;color:#000;background-color: #fff;padding: -30px;"align="center">Contact Us</p>
+        <section class="contact" id="Contact Us">
+            
+            <div>
+                <p style="font-size: 30px;color:#ffffff;background-color: #000000;padding: -30px;"align="center">Enquiry Form</p>
+                <form style="background-image: url(../images/diamond8.jpg);background-repeat: no-repeat;background-size: cover;color:#000000;">
+                    <label for="fname">First Name:</label>
+                    <input type="text" id="fname" name="fname" placeholder="Your first name">
+                    <br/>
+                    <label for="lname">Last Name:</label>
+                    <input type="text" id="lname" name="lname" placeholder="Your last name">
+                    <br/>
+                    <label for="country">Country:</label>
+                    <select id="country" name="country" style="height:40px;width:450px;border-radius: 20px;">
+                        <option value="australia">India</option>
+                        <option value="india">Canada</option>
+                        <option value="usa">USA</option>
+                    </select>
+                    <br/>
+                    <label for="message">Message:</label>
+                    <br/>
+                    <textarea id="message" name="message" placeholder="Write something.." style="height:40px;width:450px;border-radius: 20px;"></textarea>
+                    <br/>
+                    <input type="submit" value="Submit" style="height:60px;width:200px;border-radius: 40px;margin-left:140px">
+                </form>
+            </div>
+            <div>
+                <p style="font-size: 30px;color:#ffffff;background-color: #000000;padding: -30px;padding-left:300px;"align="center">Other Details</p>
+                <div style="background-color: #fff;
+            padding:20px;
+            height:400px;
+            width:680px;
+            margin-left:40px;
+            color:black;
+            font-size: 30px;
+            border-radius: 20px;
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+            background-image: url(../images/diamond8.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            " >
+                    <span>Instagram</span>
+                    <i class="fa-brands fa-square-instagram" style="padding-left:20px;"></i>
+                    <br/>
+                    <span>Facebook</span>
+                    <i class="fa-brands fa-facebook" style="padding-left:36px;"></i>
+                    <br/>
+                    <span>Linkedin</span>
+                    <i class="fa-brands fa-linkedin" style="padding-left:50px;"></i>
+                    <br/>
+                    <span>X</span>
+                    <i class="fa-brands fa-square-x-twitter" style="padding-left:155px;"></i>
+                    <br/>
+                    <br/>
+                    <span>Contact Number :</span>
+                    <span style="padding-left:20px;"><u>+91 0000000000</u></span>
+                    <br/>
+                    <span>Email :</span>
+                    <span style="padding-left:190px;"><u>www.Gmail.com</u></span>  
+                    <br/>   
+                    <span>Address :</span>       
+                    <span style="padding-left:140px;">
+Hera Jewel Pvt Ltd
+
+No:727, 1st Floor, IUY Jsdsns nsdnsn,
+Pasdfgh Road, Tsjdgjf Lights, hjknbg,
+hjkjj hkkk 000000.</span>        
+                    
+                    
+
+                </div>
+            </div>
+        </section>
+        <p style="font-size: 30px;color:#ffffff;background-color: #000000;padding: -30px;padding-left:10px;width: 100%;"align="center">Design By Artist <br/>PARI  YADAV</p>
+
+
+
+
+        <!--trial based-->
+
+
+
+        
+    </body>
+</html>

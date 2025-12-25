@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile 1.2</title>
+    <!--<link rel="stylesheet" href="bootstrap-5.2.3-dist/css/bootstrap.min.css">-->
+    <!-- ✅ Bootstrap CSS (CDN version) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            margin: 0px;
+            padding: 0px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        header {
+            position: fixed;
+            top: 0px;
+            width: 100%;
+            z-index: 1;
+        }
+        .activity:hover {
+            transform: scale(1.1, 1.1);
+            transition: ease-in-out 0.8s;
+            border-radius: 200px;
+            border: red solid 1px;
+            border-bottom-left-radius: 2px;
+            border-top-right-radius: 2px;
+            height: 99%;
+        
+        }
+    </style>
+</head>
+
+<body>
+    <!--<script src="bootstrap-5.2.3-dist/js/bootstrap.bundle.min.js"></script>-->
+    <!-- ✅ Bootstrap JS (CDN version) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-danger fixed-top">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <img src="data:image/webp;base64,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"
+                        alt="" width="50" height="44" class="d-inline-block align-text-center">
+                    <a class="nav-link text-light pe-5" href="#" style="font-weight: bolder;font-size: 25px;">STAR
+                        INFOTECH</a>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active text-light" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="#About">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" aria-current="page" href="#Mentors">Mentors</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" aria-current="page" href="#Academic">Academics</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="#Contact">Contact</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                        <button class="btn btn-outline-light text-light" type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Body -->
+
+    <div class="container-fluid bg-danger">
+        <div class="row">
+            <div class="col">
+                <img src="https://th.bing.com/th/id/OIP.z2wLS1hgAR-Y1vAubXt4KgHaD8?w=317&h=180&c=7&r=0&o=7&cb=ucfimg2&pid=1.7&rm=3&ucfimg=1"
+                    class="img-fluid w-100" alt="Star infotech image" style="height: 600px;">
+            </div>
+        </div>
+    </div>
+
+
+    <!-- about college -->
+    <div class="container-fluid mt-4 mb-4 p-5" id="About">
+        <div class="row">
+            <div class="col-3 col-md-3 col-lg-3 text-center bg-danger text-light p-3 justify-center"
+                style="font-size: 25px; font-weight: bolder;align-items: center;justify-content: center;">
+                About Us
+            </div>
+            <div class="col-9 col-md-9 col-lg-9">
+                <div class="row">
+                    <div class="col col-xs-12 col-sm-6 col-md-3">
+                        <nav id="navbar-example3"
+                            class="navbar navbar-light bg-light flex-column align-items-stretch p-3">
+                            <a class="navbar-brand" href="#">Navbar</a>
+                            <nav class="nav nav-pills flex-column">
+                                <a class="nav-link" href="#item-1">Our Stories</a>
+                                <a class="nav-link" href="#item-2">Our Specialization</a>
+                                <a class="nav-link" href="#item-3">Our Experience</a>
+
+                            </nav>
+                        </nav>
+                    </div>
+                    <div class="col col-xs-12 col-sm-6 col-md-9" style="height: 300px; overflow-y: scroll;">
+                        <div data-bs-spy="scroll" data-bs-target="#navbar-example3" data-bs-offset="0" tabindex="0">
+                            <h4 id="item-1">Our Stories</h4>
+                            <p>We are a team of professionals that provide technology and solutions for our customers.
+                                STA Infotech is a leading SI and a Premier Solution Provider in IT space. The company
+                                can execute a broad range of System Integration and Project Management related to IT
+                                needs. We focus on a consultative, business first approach in everything we do, to solve
+                                challenges for our clients. We strategically enhance our customer environments with the
+                                right digital solutions, diverse expertise, compassion, and a deep understanding of the
+                                client’s vision. Our core capabilities include Managed IT Services, Infrastructure and
+                                IT Consulting .
+
+                                Innovation is the key to bring delight to customer in all aspects of interactions. We
+                                have built systems to manage back-end service and delivery in a most effective manner.
+                            </p>
+
+                            <h4 id="item-2">Our Specialization</h4>
+                            <p>Star Infotech has strength of about 25 personnel having concentration in a certain
+                                product groups. Our specialization is in Ware House Management Systems, Office
+                                Automation Systems, RF-ID solutions, Wi-Fi Systems, Smart Card Solutions, Time
+                                Attendance Devices, Payroll and Human Resource Management Systems.
+
+                                We also deal in Barcode Technology related projects. We supply and maintain Thermal
+                                Transfer Printers, Direct Thermal Printers, Barcode Scanners, BlueTooth Scanners and
+                                Data Collection Units. Integrating Barcode Technology with any existing system or
+                                building new system as per the requirement are also our focus areas. We are authorized
+                                distributors of INTERCODE SOLUTIONS (A Division Of Interlabels Industries Pvt. Ltd.),
+                                who brings the power of Barcode Technology to you with SATO (JAPAN), Intermac, Symbol
+                                (USA), Psion Techlogix (Canada), Argox, Metrologic (USA).</p>
+                            <h4 id="item-3">Our Experience</h4>
+                            <p>Lead by a team of highly qualified dedicated professionals, we have been helping
+                                different business segments like Point of Sale, Retails Shops, Distributors,
+                                Wholesalers, Warehouse Management, Restaurants, Hotel Management, Manpower Management
+                                System, Marketing, etc. We have integrated our systems on SAP, RAMCO, Oracle along with
+                                RF/Batch mode solutions. Looking at the successful projects we have implemented nobody
+                                will have an inch of doubt about our expertise.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Teachers -->
+    <div class="container-fluid bg-light p-5" id="Mentors">
+        <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <!--  -->
+                    <div class="card bg-danger text-light">
+                        <div class="card-img-start">
+                            <img src="https://starinfotechcollege.com/wp-content/uploads/2024/07/11-1.webp"
+                                class="d-block rounded float-start" alt="deepa mam image"
+                                style="height: 250px; width: 400px; margin-right: 20px; margin-left: 20px;">
+                            <h2 class="p-5">MISS DEEPA NANKWANI</h2>
+                            <p>SENIOR LECTURER</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="card bg-danger text-light">
+                        <div class="card-img-start">
+                            <img src="https://starinfotechcollege.com/wp-content/uploads/2025/11/Mr.-Mohammed-Imran.webp"
+                                class="d-block rounded float-start" alt="deepa mam image"
+                                style="height: 250px; width: 400px; margin-right: 20px; margin-left: 20px;">
+                            <h2 class="p-5">MR. MOHAMMED IMRAN KHAN</h2>
+                            <p>SENOIR LECTURER</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="card bg-danger text-light">
+                        <div class="card-img-start">
+                            <img src="https://starinfotechcollege.com/wp-content/uploads/2025/11/Noorus-Sabah.webp"
+                                class="d-block rounded float-start" alt="deepa mam image"
+                                style="height: 250px; width: 400px; margin-right: 20px; margin-left: 20px;">
+                            <h2 class="p-5">MISS NOORUS SABAH</h2>
+                            <p>LECTURER</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="card bg-danger text-light">
+                        <div class="card-img-start">
+                            <img src="https://starinfotechcollege.com/wp-content/uploads/2025/11/Mehzabeen-Moyal.webp"
+                                class="d-block rounded float-start" alt="deepa mam image"
+                                style="height: 250px; width: 400px; margin-right: 20px; margin-left: 20px;">
+                            <h2 class="p-5">MISS MEHZABEEN MOYAL</h2>
+                            <p>LECTURER</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="card bg-danger text-light">
+                        <div class="card-img-start">
+                            <img src="https://starinfotechcollege.com/wp-content/uploads/2025/11/Chandra-Bhan-Singh-Rathore.webp"
+                                class="d-block rounded float-start" alt="deepa mam image"
+                                style="height: 250px; width: 400px; margin-right: 20px; margin-left: 20px;">
+                            <h2 class="p-5">MR. CHANDRA BHAN SINGH RATHORE</h2>
+                            <p>SENOIR LECTURER</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="card bg-danger text-light">
+                        <div class="card-img-start">
+                            <img src="https://starinfotechcollege.com/wp-content/uploads/2025/11/Mrs.-Dipti-Kothari.webp"
+                                class="d-block rounded float-start" alt="deepa mam image"
+                                style="height: 250px; width: 400px; margin-right: 20px; margin-left: 20px;">
+                            <h2 class="p-5">MRS. DEPTI KOTHARI</h2>
+                            <p>SENOIR LECTURER</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+    <!-- other activities -->
+
+    <div class="container-fluid text-center text-danger p-3 rounded" id="Academic">
+        <div class="row m-2 bg-danger p-5 text-light rounded">
+            <div class="col">
+                <h4>ACADEMICS</h4>
+            </div>
+        </div>
+        <div class="row m-2 bg-danger p-3 rounded">
+            <div class="col">
+                <div class="card">
+                    <div class="card-head">
+                        <img src="https://starinfotechcollege.com/wp-content/uploads/2024/07/Modern-Digital-Marketing-Business-Services-Blog-Banner-1-1536x1019.jpg" class="img-fluid card-image-top h-75 w-75 activity">
+                    </div>
+                    <div class="card-body">
+                        <h4>Bachelor's Degree In Computer Application</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <div class="card-head">
+                        <img src="https://starinfotechcollege.com/wp-content/uploads/2024/07/Modern-Digital-Marketing-Business-Services-Blog-Banner-2-1536x1019.jpg" class="img-fluid card-image-top h-75 w-75 activity">
+                    </div>
+                    <div class="card-body">
+                        <h4>Master's Degree In Computer Applications</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row m-2 bg-danger p-3 rounded">
+            <div class="col">
+                <div class="card">
+                    <div class="card-head">
+                        <img src="https://starinfotechcollege.com/wp-content/uploads/2024/07/Modern-Digital-Marketing-Business-Services-Blog-Banner-3-1536x1019.jpg" class="img-fluid card-image-top h-75 w-75 activity">
+                    </div>
+                    <div class="card-body">
+                        <h4>Master's Degree Of Science In IT</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <div class="card-head">
+                        <img src="https://starinfotechcollege.com/wp-content/uploads/2024/07/academic-box-3.jpg" class="img-fluid card-image-top h-75 w-75 activity">
+                    </div>
+                    <div class="card-body">
+                        <h4>Salesforce</h4>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="container-fluid text-center text-danger p-3 rounded">
+        <div class="row m-2 bg-danger p-5 text-light rounded">
+            <div class="col">
+                <h4>Ohter Activities</h4>
+            </div>
+        </div>
+        <div class="row m-2 bg-danger p-3 rounded">
+            <div class="col">
+                <div class="card">
+                    <div class="card-head">
+                        <img src="https://starinfotechcollege.com/wp-content/uploads/2024/07/Red-shoes-sale-promotion-instagram-post-5.webp" class="img-fluid card-image-top h-75 w-75 activity">
+                    </div>
+                    <div class="card-body">
+                        <h4>Sports day</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <div class="card-head">
+                        <img src="https://starinfotechcollege.com/wp-content/uploads/2024/07/Red-shoes-sale-promotion-instagram-post-3.webp" class="img-fluid card-image-top h-75 w-75 activity">
+                    </div>
+                    <div class="card-body">
+                        <h4>Study Time</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row m-2 bg-danger p-3 rounded">
+            <div class="col">
+                <div class="card">
+                    <div class="card-head">
+                        <img src="https://starinfotechcollege.com/wp-content/uploads/2025/11/Untitled-design-43-1.webp" class="img-fluid card-image-top h-75 w-75 activity">
+                    </div>
+                    <div class="card-body">
+                        <h4>Freshers Party</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row m-2 bg-danger p-3 rounded">
+            <div class="col">
+                <div class="card">
+                    <div class="card-head">
+                        <img src="https://starinfotechcollege.com/wp-content/uploads/2024/07/Red-shoes-sale-promotion-instagram-post-5.webp" class="img-fluid card-image-top h-75 w-75 activity">
+                    </div>
+                    <div class="card-body">
+                        <h4>Sports day</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <div class="card-head">
+                        <img src="https://starinfotechcollege.com/wp-content/uploads/2024/07/Red-shoes-sale-promotion-instagram-post-3.webp" class="img-fluid card-image-top h-75 w-75 activity">
+                    </div>
+                    <div class="card-body">
+                        <h4>Study Time</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- footer contact page-->
+    <footer id="Contact">
+        <div class="container-fluid bg-danger text-light text-center p-3 pt-5 justify-content-center">
+            <img src="data:image/webp;base64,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"
+                                class="d-block rounded mx-auto" alt="deepa mam image"
+                                style="height: 40px; width: 40px;">
+                                <br />
+            <h4>STAR INFOTECH COLLEGE</h4>
+            <p>AJMER</p><br />
+            <p>Address : K-101, Anasagar Link Road,<br /> Ajmer(Rajasthan) 305001</p>
+            <p>Email : <a href="info@starinfotechcollege.com">info@starinfotechcollege.com</a></p>
+            <p>Contact Number : +91 – 6375154474, 91- 7073125888</p>
+            <p>© 2024 Star Infotechs. All rights reserved.</p>
+            <br>
+            <br>
+
+        </div>
+    </footer>
+</body>
+
+</html>
